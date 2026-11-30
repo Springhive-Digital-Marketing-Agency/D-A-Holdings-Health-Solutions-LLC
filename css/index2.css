@@ -3461,7 +3461,6 @@ body, p, li, label, input, textarea, select, button, .btn,
     font-size: 16px !important;
     text-align: center;
     position: relative;
-    z-index: 1001;
     border-bottom: 1px solid rgba(255, 255, 255, 0.15);
 }
 
@@ -3507,6 +3506,7 @@ body, p, li, label, input, textarea, select, button, .btn,
     padding-bottom: 40px !important;
     padding-left: 20px !important;
     padding-right: 20px !important;
+    z-index: auto !important;
 }
 
 /* Laptop View (Max 1440px) */
