@@ -3860,6 +3860,7 @@ body, p, li, label, input, textarea, select, button, .btn,
 
 @media (max-width: 767px) {
     .banner-hero-section {
+        height: auto;
         min-height: 480px;
     }
 
@@ -4658,4 +4659,16 @@ button,
         flex-wrap: wrap;
         gap: 8px;
     }
+}
+
+/* Ensure in-page anchor targets clear sticky header cleanly */
+#evaluations,
+#medication-management,
+#psychotherapy,
+#telehealth,
+#assessments,
+#treatment-planning,
+#education,
+#appointment-form {
+    scroll-margin-top: 140px;
 }
