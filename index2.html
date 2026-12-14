@@ -16,7 +16,7 @@
         rel="stylesheet">
 
     <!-- Main Stylesheet -->
-    <link rel="stylesheet" href="css/index2.css?v=20261207">
+    <link rel="stylesheet" href="css/index2.css?v=20261214">
     
     <style>
         /* ==========================================================================
@@ -42,15 +42,15 @@
         }
 
         /* Desktop Header: clean space-between layout with controlled max-width and centered nav */
-        @media screen and (min-width: 1025px) {
+        @media screen and (min-width: 1240px) {
             .site-header .container,
             .header-container {
                 display: flex !important;
                 align-items: center !important;
                 justify-content: space-between !important;
-                max-width: 1440px !important;
+                max-width: 1480px !important;
                 width: 100% !important;
-                gap: 1.5rem !important;
+                gap: 1.15rem !important;
             }
             .site-header .brand-logo {
                 flex-shrink: 0 !important;
@@ -61,19 +61,46 @@
                 align-items: center !important;
                 justify-content: center !important;
                 flex: 1 1 auto !important;
-                gap: clamp(1rem, 1.5vw, 2rem) !important;
+                gap: clamp(0.85rem, 1.15vw, 1.65rem) !important;
             }
             .header-actions {
                 flex-shrink: 0 !important;
                 margin-left: 0 !important;
+                display: flex !important;
+                align-items: center !important;
+                gap: 0.65rem !important;
             }
             .menu-toggle {
                 display: none !important;
             }
         }
 
-        /* Tablet & Mobile Header (Max 1024px): Logo on Left, Actions (Hamburger & Button) on Right */
-        @media screen and (max-width: 1024px) {
+        @media screen and (min-width: 1240px) and (max-width: 1380px) {
+            .site-header .container,
+            .header-container {
+                padding-left: 24px !important;
+                padding-right: 24px !important;
+                gap: 0.75rem !important;
+            }
+            .desktop-nav {
+                gap: 0.72rem !important;
+            }
+            .desktop-nav .nav-link {
+                font-size: 0.8rem !important;
+            }
+            .site-header .header-actions {
+                gap: 0.5rem !important;
+            }
+            .site-header .header-actions .btn-portal-header,
+            .site-header .header-actions .btn-consultation {
+                padding: 0.5rem 0.86rem !important;
+                font-size: 0.72rem !important;
+                letter-spacing: 0.03em !important;
+            }
+        }
+
+        /* Tablet & Compact Laptop Header (Max 1239px): Logo on Left, Actions (Hamburger & CTAs) on Right */
+        @media screen and (max-width: 1239px) {
             .site-header .container,
             .header-container {
                 display: flex !important;
@@ -90,7 +117,7 @@
                 margin-left: auto !important;
                 display: flex !important;
                 align-items: center !important;
-                gap: 1rem !important;
+                gap: 0.7rem !important;
                 flex-shrink: 0 !important;
             }
             .menu-toggle {
@@ -111,17 +138,18 @@
                 padding: 0.35rem 0 !important;
             }
             .site-header .brand-logo img {
-                height: 90px !important;
+                height: 76px !important;
             }
             .desktop-nav {
-                gap: 1.25rem !important;
+                gap: 0.72rem !important;
             }
             .desktop-nav .nav-link {
-                font-size: 15px !important;
+                font-size: 13px !important;
             }
-            .header-actions .btn-consultation {
-                padding: 0.55rem 1.3rem !important;
-                font-size: 0.86rem !important;
+            .header-actions .btn-consultation,
+            .header-actions .btn-portal-header {
+                padding: 0.5rem 0.86rem !important;
+                font-size: 0.72rem !important;
             }
 
             /* Hero Section: perfectly fitted for laptop screens without cutoff */
@@ -312,13 +340,14 @@
             </nav>
 
             <div class="header-actions">
-                <!-- Hamburger Menu Toggle (Positioned before Book Appointment for Laptop & Tablet) -->
+                <!-- Hamburger Menu Toggle (Positioned before Actions for Tablet & Compact Laptop) -->
                 <button class="menu-toggle" id="menuToggle" aria-label="Toggle Navigation Menu" aria-expanded="false">
                     <span class="bar"></span>
                     <span class="bar"></span>
                     <span class="bar"></span>
                 </button>
-                <a href="book-appointment.html" class="btn btn-consultation">Book Appointment</a>
+                <a href="https://shorturl.at/UQvm4" target="_blank" rel="noopener noreferrer" class="btn btn-portal-header">Patient Portal</a>
+                <a href="book-appointment.html" class="btn btn-consultation">Request an Appointment</a>
             </div>
         </div>
     </header>
@@ -348,11 +377,13 @@
             <a href="insurance-billing.html" class="drawer-link">Insurance &amp; Billing</a>
             <a href="intake-form.html" class="drawer-link">Patient Intake Form</a>
             <a href="faq.html" class="drawer-link">Frequently Asked Questions</a>
-            <a href="book-appointment.html" class="drawer-link">Book an Appointment</a>
+            <a href="https://shorturl.at/UQvm4" target="_blank" rel="noopener noreferrer" class="drawer-link">Patient Portal</a>
+            <a href="book-appointment.html" class="drawer-link">Request an Appointment</a>
             <a href="contact.html" class="drawer-link">Contact Us</a>
         </nav>
         <div class="drawer-footer">
-            <a href="book-appointment.html" class="btn btn-consultation btn-full">Book Appointment</a>
+            <a href="https://shorturl.at/UQvm4" target="_blank" rel="noopener noreferrer" class="btn btn-portal-header btn-full">Patient Portal</a>
+            <a href="book-appointment.html" class="btn btn-consultation btn-full">Request an Appointment</a>
             <a href="tel:2409176203" class="drawer-phone"><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align: text-bottom; margin-right: 4px;"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg> 240-917-6203</a>
         </div>
     </div>
@@ -465,48 +496,102 @@
             </div>
         </section>
 
-        <!-- Philosophy / Editorial Introduction -->
-        <section class="philosophy-section section-padding bg-ivory" id="about-intro">
+        <!-- Telehealth Availability Notice -->
+        <section class="telehealth-availability-section bg-ivory" id="telehealth-availability">
             <div class="container">
-                <div class="philosophy-grid">
-                    <div class="philosophy-left reveal">
-                        <span class="section-eyebrow text-sage">WELCOME TO D &amp; A HOLDINGS</span>
-                        <h2 class="editorial-heading">Treating the whole person, not solely a diagnosis.</h2>
+                <div class="telehealth-availability-card reveal">
+                    <div>
+                        <span class="telehealth-availability-badge">
+                            <span class="telehealth-availability-dot" aria-hidden="true"></span>
+                            Telehealth Availability
+                        </span>
+                        <h2 class="telehealth-availability-title">Currently Offering Telehealth Services</h2>
+                        <p class="telehealth-availability-text">
+                            We are currently providing telehealth services. In-person appointments are not available at this time. In-person services will be announced when our office becomes operational.
+                        </p>
                     </div>
-                    <div class="philosophy-right reveal delay-1">
-                        <div class="gold-accent-bar"></div>
-                        <p class="lead-text">
-                            At D &amp; A Holdings Health Solutions LLC, compassionate care, respect, and individualized
-                            support are at the heart of what we do.
-                        </p>
-                        <p class="secondary-text">
-                            We understand that seeking support for your mental and emotional well-being is an important
-                            step. Our goal is to provide a welcoming, confidential, and supportive environment where
-                            every individual feels heard, respected, and valued. We partner with clients to overcome
-                            challenges, improve emotional wellness, and work toward meaningful, lasting change.
-                        </p>
-                        <a href="about.html" class="editorial-link">
-                            <span>Read More About Our Mission &amp; Approach</span>
-                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                                stroke-width="2">
-                                <line x1="5" y1="12" x2="19" y2="12"></line>
-                                <polyline points="12 5 19 12 12 19"></polyline>
-                            </svg>
-                        </a>
+                    <div class="telehealth-availability-actions">
+                        <a href="telehealth.html" class="btn btn-outline-navy">Telehealth Information</a>
                     </div>
                 </div>
             </div>
         </section>
 
-        <!-- Services Overview Grid (Official 6 Core Services) -->
+        <!-- Who We Serve -->
+        <section class="section-padding bg-ivory" id="who-we-serve">
+            <div class="container">
+                <div class="section-header-center reveal">
+                    <span class="section-eyebrow text-sage">WHO WE SERVE</span>
+                    <h2 class="section-heading">Mental Health Care Across the Lifespan</h2>
+                    <p class="section-subtext">
+                        D &amp; A Holdings Health Solutions LLC provides compassionate, individualized, and evidence-informed behavioral and psychiatric care for children, adolescents, adults, and older adults.
+                    </p>
+                </div>
+
+                <div class="who-serve-grid">
+                    <!-- Children & Adolescents -->
+                    <article class="who-serve-card reveal">
+                        <div class="who-serve-img-wrap">
+                            <img src="images/service_child.jpg" alt="Children and Adolescents Ages 6 to 17 mental health care" class="who-serve-img">
+                            <span class="who-serve-age-tag">Ages 6&ndash;17</span>
+                        </div>
+                        <div class="who-serve-body">
+                            <h3 class="who-serve-title">Children and Adolescents</h3>
+                            <p class="who-serve-desc">
+                                Individualized psychiatric care for youth experiencing emotional, attention, mood, or behavioral difficulties, partnering closely with parents and guardians.
+                            </p>
+                            <div class="who-serve-footer">
+                                <a href="child-adolescent.html" class="service-cta">
+                                    <span>Learn More</span>
+                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <line x1="5" y1="12" x2="19" y2="12"></line>
+                                        <polyline points="12 5 19 12 12 19"></polyline>
+                                    </svg>
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Adults & Older Adults -->
+                    <article class="who-serve-card reveal delay-1">
+                        <div class="who-serve-img-wrap">
+                            <img src="images/service_adult.jpg" alt="Adults and Older Adults Ages 18 and Above mental health care" class="who-serve-img">
+                            <span class="who-serve-age-tag">Ages 18 and Above</span>
+                        </div>
+                        <div class="who-serve-body">
+                            <h3 class="who-serve-title">Adults and Older Adults</h3>
+                            <p class="who-serve-desc">
+                                Compassionate psychiatric evaluations and ongoing support focused on symptom stability, coping strategies, and improved everyday functioning.
+                            </p>
+                            <div class="who-serve-footer">
+                                <a href="adult-mental-health.html" class="service-cta">
+                                    <span>Learn More</span>
+                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <line x1="5" y1="12" x2="19" y2="12"></line>
+                                        <polyline points="12 5 19 12 12 19"></polyline>
+                                    </svg>
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="who-serve-quick-links reveal">
+                    <a href="about.html" class="btn btn-outline-navy">About Our Practice</a>
+                    <a href="why-choose-us.html" class="btn btn-outline-navy">Why Choose Us</a>
+                    <a href="conditions.html" class="btn btn-outline-navy">Conditions We Treat</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Currently Available (Concise Overview Linking to Dedicated Pages) -->
         <section class="services-section section-padding bg-white" id="services-overview">
             <div class="container">
                 <div class="section-header-center reveal">
-                    <span class="section-eyebrow text-gold">COMPREHENSIVE SERVICES</span>
+                    <span class="section-eyebrow text-gold">SERVICES CURRENTLY AVAILABLE</span>
                     <h2 class="section-heading">Personalized psychiatric and behavioral care.</h2>
                     <p class="section-subtext">
-                        We provide psychiatric evaluations, medication management, psychotherapy services, ongoing psychiatric monitoring,
-                        education, and individualized treatment planning designed around your clinical needs.
+                        Explore the mental health and psychiatric services offered at D &amp; A Holdings Health Solutions LLC. Select any service below for full details.
                     </p>
                 </div>
 
@@ -520,12 +605,10 @@
                         </div>
                         <div class="service-body">
                             <h3 class="service-title">PSYCHIATRIC EVALUATIONS</h3>
-                            <p class="service-desc">Comprehensive evaluations to understand mental health concerns,
-                                history, functioning, and treatment needs.</p>
+                            <p class="service-desc">Comprehensive evaluations to understand mental health concerns, history, functioning, and treatment needs.</p>
                             <a href="psychiatric-evaluations.html" class="service-cta">
                                 <span>Learn More</span>
-                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                                    stroke-width="2">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                                     <line x1="5" y1="12" x2="19" y2="12"></line>
                                     <polyline points="12 5 19 12 12 19"></polyline>
                                 </svg>
@@ -541,12 +624,10 @@
                         </div>
                         <div class="service-body">
                             <h3 class="service-title">MEDICATION MANAGEMENT</h3>
-                            <p class="service-desc">Thoughtful psychiatric prescribing, monitoring effectiveness,
-                                education, and ongoing follow-up care.</p>
+                            <p class="service-desc">Thoughtful psychiatric prescribing, monitoring effectiveness, education, and ongoing follow-up care.</p>
                             <a href="medication-management.html" class="service-cta">
                                 <span>Learn More</span>
-                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                                    stroke-width="2">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                                     <line x1="5" y1="12" x2="19" y2="12"></line>
                                     <polyline points="12 5 19 12 12 19"></polyline>
                                 </svg>
@@ -562,21 +643,10 @@
                         </div>
                         <div class="service-body">
                             <h3 class="service-title">PSYCHOTHERAPY SERVICES</h3>
-                            <p class="service-desc">Evidence-based psychotherapy providing personalized clinical care to foster emotional resilience, coping strategies, and long-term wellness.</p>
-                            <div class="service-sub-items">
-                                <div class="service-sub-item">
-                                    <span class="service-sub-bullet">&bull;</span>
-                                    <span><strong>Individual Therapy:</strong> Personalized one-on-one sessions for focused care.</span>
-                                </div>
-                                <div class="service-sub-item">
-                                    <span class="service-sub-bullet">&bull;</span>
-                                    <span><strong>Family Therapy:</strong> Strengthening communication and family support.</span>
-                                </div>
-                            </div>
+                            <p class="service-desc">Evidence-based individual and family therapy designed to foster emotional resilience, coping strategies, and long-term wellness.</p>
                             <a href="services.html#psychotherapy" class="service-cta">
                                 <span>Learn More</span>
-                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                                    stroke-width="2">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                                     <line x1="5" y1="12" x2="19" y2="12"></line>
                                     <polyline points="12 5 19 12 12 19"></polyline>
                                 </svg>
@@ -592,12 +662,10 @@
                         </div>
                         <div class="service-body">
                             <h3 class="service-title">TELEHEALTH SERVICES</h3>
-                            <p class="service-desc">Convenient, secure virtual psychiatric evaluations and follow-ups
-                                from the comfort and privacy of home.</p>
+                            <p class="service-desc">Convenient, secure virtual psychiatric evaluations and follow-ups from the comfort and privacy of home.</p>
                             <a href="telehealth.html" class="service-cta">
                                 <span>Learn More</span>
-                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                                    stroke-width="2">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                                     <line x1="5" y1="12" x2="19" y2="12"></line>
                                     <polyline points="12 5 19 12 12 19"></polyline>
                                 </svg>
@@ -613,12 +681,10 @@
                         </div>
                         <div class="service-body">
                             <h3 class="service-title">MENTAL HEALTH ASSESSMENTS</h3>
-                            <p class="service-desc">Identifying emotional, behavioral, and psychiatric concerns
-                                affecting relationships, work, and daily life.</p>
+                            <p class="service-desc">Identifying emotional, behavioral, and psychiatric concerns affecting relationships, work, and daily life.</p>
                             <a href="mental-health-assessments.html" class="service-cta">
                                 <span>Learn More</span>
-                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                                    stroke-width="2">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                                     <line x1="5" y1="12" x2="19" y2="12"></line>
                                     <polyline points="12 5 19 12 12 19"></polyline>
                                 </svg>
@@ -629,18 +695,15 @@
                     <!-- Service 6: Treatment Planning -->
                     <div class="service-block reveal delay-2" id="treatment-planning">
                         <div class="service-img-wrap">
-                            <img src="images/personalized_plans.png" alt="Individualized Treatment Planning"
-                                class="service-img">
+                            <img src="images/personalized_plans.png" alt="Individualized Treatment Planning" class="service-img">
                             <span class="service-tag">06 &bull; Personalized Plans</span>
                         </div>
                         <div class="service-body">
                             <h3 class="service-title">TREATMENT PLANNING</h3>
-                            <p class="service-desc">Custom plans structured around presenting concerns, strengths, and
-                                goals, modified as you progress.</p>
+                            <p class="service-desc">Custom plans structured around presenting concerns, strengths, and goals, modified as you progress.</p>
                             <a href="treatment-planning.html" class="service-cta">
                                 <span>Learn More</span>
-                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                                    stroke-width="2">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                                     <line x1="5" y1="12" x2="19" y2="12"></line>
                                     <polyline points="12 5 19 12 12 19"></polyline>
                                 </svg>
@@ -649,106 +712,105 @@
                     </div>
                 </div>
 
-                <div style="text-align: center; margin-top: 3.5rem;">
+                <div style="text-align: center; margin-top: 3rem;">
                     <a href="services.html" class="btn btn-primary">View Full Services Directory</a>
                 </div>
             </div>
         </section>
 
-        <!-- Insurance, Billing & Telehealth Access Section -->
-        <section class="section-padding bg-ivory" id="insurance-telehealth" style="border-top: 1px solid var(--clr-border-light); border-bottom: 1px solid var(--clr-border-light);">
+        <!-- How to Get Started (Unified 3-Step New Patient Process) -->
+        <section class="section-padding bg-ivory" id="how-to-get-started" style="border-top: 1px solid var(--clr-border-light); border-bottom: 1px solid var(--clr-border-light);">
             <div class="container">
                 <div class="section-header-center reveal">
-                    <span class="section-eyebrow text-gold">ACCESSIBLE &amp; TRANSPARENT CARE</span>
-                    <h2 class="section-heading">Insurance, Billing &amp; Telehealth Access</h2>
+                    <span class="section-eyebrow text-gold">NEW PATIENT ONBOARDING</span>
+                    <h2 class="section-heading">How to Get Started</h2>
                     <p class="section-subtext">
-                        We strive to make behavioral health care straightforward and accessible. Learn how our virtual appointments work, verify insurance coverage, and connect with our dedicated billing support.
+                        Follow these three steps in order to request care, complete your ICANotes intake paperwork, and receive your telehealth visit link.
                     </p>
                 </div>
 
-                <!-- 2-Column Desktop / 1-Column Laptop & Tablet: Telehealth & Hours Notice / Insurance & Billing Support -->
-                <div class="insurance-telehealth-grid">
-                    <!-- Card 1: Convenient, Flexible Behavioral Health Care -->
-                    <div class="card reveal" style="background: var(--clr-white); border-radius: 12px; padding: 2.5rem; border: 1px solid var(--clr-border-light); display: flex; flex-direction: column; justify-content: space-between;">
+                <div class="onboarding-steps-grid">
+                    <!-- STEP 1 -->
+                    <article class="onboarding-step-card reveal">
                         <div>
-                            <h3 style="font-family: var(--font-heading); font-size: 1.6rem; color: var(--clr-teal); margin-bottom: 1.2rem; line-height: 1.3;">
-                                Convenient, Flexible Behavioral Health Care
-                            </h3>
-                            <p style="font-size: 1rem; color: var(--clr-charcoal); line-height: 1.7; margin-bottom: 1.15rem;">
-                                At D &amp; A Holdings Health Solutions LLC, we are committed to making quality behavioral health services accessible and convenient for individuals and families.
-                            </p>
-                            <p style="font-size: 1rem; color: var(--clr-charcoal); line-height: 1.7; margin-bottom: 1.5rem;">
-                                We offer secure telehealth appointments, allowing clients to receive professional behavioral health care from the comfort and privacy of their preferred location.
-                            </p>
-                            <div style="background: var(--clr-ivory); border-left: 4px solid var(--clr-teal); padding: 1.25rem 1.5rem; border-radius: 0 8px 8px 0;">
-                                <h4 style="font-size: 0.95rem; font-weight: 700; color: var(--clr-teal); margin-bottom: 0.5rem; text-transform: uppercase; letter-spacing: 0.05em;">Office Hours</h4>
-                                <ul style="list-style: none; padding: 0; margin: 0; font-size: 0.95rem; color: var(--clr-charcoal); line-height: 1.8;">
-                                    <li><strong>Monday&ndash;Friday:</strong> 9:00 AM &ndash; 6:00 PM</li>
-                                    <li><strong>Saturday:</strong> 9:00 AM &ndash; 2:00 PM</li>
-                                    <li><strong>Sunday:</strong> Closed</li>
-                                </ul>
-                                <p style="margin: 0.75rem 0 0; font-size: 0.9rem; color: var(--clr-charcoal); font-style: italic; line-height: 1.5; border-top: 1px solid rgba(0,0,0,0.06); padding-top: 0.65rem;">
-                                    Appointments are scheduled based on provider availability.
-                                </p>
+                            <div class="onboarding-step-head">
+                                <span class="onboarding-step-num" aria-hidden="true">1</span>
+                                <span class="onboarding-step-tag">Step 1</span>
                             </div>
+                            <h3 class="onboarding-step-title">STEP 1 &ndash; Request an Appointment</h3>
+                            <p class="onboarding-step-desc">
+                                Begin by submitting an appointment request through our website or contacting our office directly at <a href="tel:2409176203" style="color: var(--clr-deep-teal); font-weight: 600;">240-917-6203</a>.
+                            </p>
+                            <p class="onboarding-step-note">
+                                Submitting an appointment request does not automatically confirm an appointment. Our administrative team will communicate your next instructions.
+                            </p>
                         </div>
-                    </div>
+                        <div class="onboarding-step-footer">
+                            <a href="book-appointment.html" class="btn btn-primary">Request an Appointment</a>
+                        </div>
+                    </article>
 
-                    <!-- Card 2: Insurance & Billing Partner -->
-                    <div class="card reveal delay-1" style="background: var(--clr-white); border-radius: 12px; padding: 2.5rem; border: 1px solid var(--clr-border-light); display: flex; flex-direction: column; justify-content: space-between;">
+                    <!-- STEP 2 -->
+                    <article class="onboarding-step-card reveal delay-1">
                         <div>
-                            <div style="display: inline-flex; align-items: center; gap: 8px; padding: 6px 14px; border-radius: 9999px; background: rgba(196, 164, 106, 0.15); color: #8a6c2f; font-size: 0.8rem; font-weight: 700; letter-spacing: 0.05em; text-transform: uppercase; margin-bottom: 1.2rem;">
-                                Insurance Verification &amp; Billing
+                            <div class="onboarding-step-head">
+                                <span class="onboarding-step-num" aria-hidden="true">2</span>
+                                <span class="onboarding-step-tag">Step 2</span>
                             </div>
-                            <h3 style="font-family: var(--font-heading); font-size: 1.6rem; color: var(--clr-teal); margin-bottom: 1rem;">
-                                Insurance &amp; Billing Support
-                            </h3>
-                            <p style="font-size: 1rem; color: var(--clr-charcoal); line-height: 1.7; margin-bottom: 1.25rem;">
-                                Insurance participation and benefits must be verified before services are scheduled. Please contact our office for insurance verification and billing assistance. Our administrative team works directly with patients to verify coverage and clarify payment responsibilities.
+                            <h3 class="onboarding-step-title">STEP 2 &ndash; Complete ICANotes Intake Forms</h3>
+                            <p class="onboarding-step-desc">
+                                Our office will provide instructions for completing your required <strong>ICANotes</strong> patient intake forms. Please complete your intake paperwork after receiving instructions and before your scheduled appointment, allowing sufficient time for review.
                             </p>
-                            <div style="margin-bottom: 1.5rem;">
-                                <div style="display: flex; gap: 12px; margin-bottom: 1rem;">
-                                    <div style="color: var(--clr-teal); font-weight: 700;">&#10003;</div>
-                                    <div style="font-size: 0.95rem; color: var(--clr-charcoal); line-height: 1.5;">
-                                        <strong>Coverage Verification:</strong> We verify benefits before your session to identify applicable copays or deductibles.
-                                    </div>
-                                </div>
-                                <div style="display: flex; gap: 12px; margin-bottom: 1rem;">
-                                    <div style="color: var(--clr-teal); font-weight: 700;">&#10003;</div>
-                                    <div style="font-size: 0.95rem; color: var(--clr-charcoal); line-height: 1.5;">
-                                        <strong>Professional Billing Management:</strong> Billing inquiries and claims management are facilitated in partnership with <strong>I Work Efficient Billers</strong>.
-                                    </div>
-                                </div>
-                                <div style="display: flex; gap: 12px;">
-                                    <div style="color: var(--clr-teal); font-weight: 700;">&#10003;</div>
-                                    <div style="font-size: 0.95rem; color: var(--clr-charcoal); line-height: 1.5;">
-                                        <strong>Direct Assistance:</strong> For billing questions or payment assistance, contact our billing team at <a href="tel:2409176203" style="color: var(--clr-teal); font-weight: 600;">240-917-6203</a>.
-                                    </div>
-                                </div>
-                            </div>
                         </div>
+                        <div class="onboarding-step-footer">
+                            <a href="https://shorturl.at/UQvm4" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                                Complete Your Intake Forms
+                            </a>
+                            <a href="intake-form.html" class="editorial-link" style="font-size: 0.85rem;">
+                                <span>Intake Form Info</span>
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <line x1="5" y1="12" x2="19" y2="12"></line>
+                                    <polyline points="12 5 19 12 12 19"></polyline>
+                                </svg>
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- STEP 3 -->
+                    <article class="onboarding-step-card reveal delay-2">
                         <div>
-                            <a href="insurance-billing.html" class="btn btn-primary" style="width: 100%; text-align: center; justify-content: center;">View Insurance &amp; Billing Details</a>
+                            <div class="onboarding-step-head">
+                                <span class="onboarding-step-num" aria-hidden="true">3</span>
+                                <span class="onboarding-step-tag">Step 3</span>
+                            </div>
+                            <h3 class="onboarding-step-title">STEP 3 &ndash; Receive Your Telehealth Visit Link</h3>
+                            <p class="onboarding-step-desc">
+                                After your appointment has been arranged, our office will send a <strong>separate telehealth visit link</strong> and instructions for joining your scheduled virtual consultation.
+                            </p>
+                            <p class="onboarding-step-note">
+                                Your telehealth visit link is separate from the ICANotes intake portal and is used specifically to join your virtual appointment.
+                            </p>
                         </div>
-                    </div>
+                        <div class="onboarding-step-footer">
+                            <a href="telehealth.html" class="btn btn-outline-navy">Telehealth Guide</a>
+                        </div>
+                    </article>
                 </div>
 
-                <!-- Patient Instructions: Getting Started with Telehealth Services -->
-                <div class="card reveal" style="background: var(--clr-white); border-radius: 12px; padding: 2.25rem 2.5rem; border: 1px solid var(--clr-border-light); border-left: 4px solid var(--clr-gold); margin-top: 2rem; margin-bottom: 2.5rem; box-shadow: 0 4px 15px rgba(0, 0, 0, 0.03);">
-                    <div style="display: inline-flex; align-items: center; gap: 8px; padding: 6px 14px; border-radius: 9999px; background: rgba(196, 164, 106, 0.15); color: #8a6c2f; font-size: 0.8rem; font-weight: 700; letter-spacing: 0.05em; text-transform: uppercase; margin-bottom: 1.1rem;">
-                        Patient Instructions
-                    </div>
-                    <h3 style="font-family: var(--font-heading); font-size: 1.45rem; color: var(--clr-teal); margin-bottom: 0.85rem; line-height: 1.35;">
-                        Getting Started with Telehealth Services
-                    </h3>
-                    <p style="font-size: 1rem; color: var(--clr-charcoal); line-height: 1.75; margin: 0 0 1.5rem 0;">
-                        New patients must complete their initial intake forms through our secure client portal. Once we receive and review the completed forms, our office will coordinate your appointment and provide a separate secure link and instructions for joining your telehealth session.
-                    </p>
-                    <div>
-                        <a href="https://shorturl.at/UQvm4" target="_blank" rel="noopener noreferrer" class="btn btn-primary" style="display: inline-flex; align-items: center; justify-content: center; text-decoration: none;">
-                            Complete Your Intake Forms
-                        </a>
-                    </div>
+                <!-- Portal & Telehealth Link Separation Callout -->
+                <div class="onboarding-link-notice reveal">
+                    <span class="onboarding-link-notice-pill">Important Patient Note</span>
+                    <h3>ICANotes Intake Paperwork &amp; Telehealth Visit Links Are Separate</h3>
+                    <ul>
+                        <li>The <strong>ICANotes Patient Portal</strong> is where you complete patient registration, medical history, and consent forms prior to your visit.</li>
+                        <li>Your <strong>Telehealth Visit Link</strong> will be communicated separately by our office once your appointment is arranged and is used to attend your virtual session.</li>
+                    </ul>
+                </div>
+
+                <div class="onboarding-meta-row reveal">
+                    <a href="new-patients.html" class="btn btn-outline-navy">New Patients Guide</a>
+                    <a href="telehealth.html" class="btn btn-outline-navy">Telehealth Services Details</a>
+                    <a href="insurance-billing.html" class="btn btn-outline-navy">Insurance &amp; Billing Support</a>
                 </div>
 
                 <!-- 24/7 Crisis Hotline Bar -->
@@ -767,427 +829,18 @@
             </div>
         </section>
 
-        <!-- Two Specialized Lifespan Care Pillars (Child & Adolescent vs Adult) -->
-        <section class="featured-care-section section-padding bg-ivory" id="lifespan-care">
-            <div class="container">
-                <div class="section-header-center reveal">
-                    <span class="section-eyebrow text-sage">CARE ACROSS THE LIFESPAN</span>
-                    <h2 class="section-heading">Serving Children &amp; Adolescents (6&ndash;17) and Adults (18 and Above) &bull; Waldorf, MD</h2>
-                    <p class="section-subtext">
-                        We serve children and adolescents between ages 6 and 17, and adults and older adults (ages 18 and above),
-                        honoring their distinct developmental and emotional needs.
-                    </p>
-                </div>
-
-                <div class="featured-care-grid" style="margin-bottom: 4rem;">
-                    <!-- Column 1: Child & Adolescent -->
-                    <div class="featured-care-text reveal">
-                        <span class="section-eyebrow text-gold">AGES 6&ndash;17</span>
-                        <h3 class="section-heading" style="font-size: 2.1rem; margin-bottom: 1rem;">Child &amp;
-                            Adolescent Mental Health</h3>
-                        <p class="featured-lead-desc">
-                            Children and adolescents may experience emotional and behavioral challenges that interfere
-                            with their development, education, friendships, and family life. We emphasize collaborative
-                            care partnering closely with parents and guardians.
-                        </p>
-
-                        <div class="care-principles-list">
-                            <div class="principle-item">
-                                <div class="principle-icon">
-                                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                                        stroke-width="1.5">
-                                        <path d="M12 20h9"></path>
-                                        <path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"></path>
-                                    </svg>
-                                </div>
-                                <div class="principle-content">
-                                    <h4>CONDITIONS EVALUATED</h4>
-                                    <p>ADHD, Anxiety, Depression, OCD, ODD, Conduct Disorder, DMDD, and emotional
-                                        regulation challenges.</p>
-                                </div>
-                            </div>
-
-                            <div class="principle-item">
-                                <div class="principle-icon">
-                                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                                        stroke-width="1.5">
-                                        <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
-                                        <circle cx="9" cy="7" r="4"></circle>
-                                    </svg>
-                                </div>
-                                <div class="principle-content">
-                                    <h4>FAMILY-CENTERED COLLABORATION</h4>
-                                    <p>Partnering with parents, guardians, schools, and pediatricians to support
-                                        healthier growth and family life.</p>
-                                </div>
-                            </div>
-                        </div>
-
-                        <div style="margin-top: 2rem;">
-                            <a href="child-adolescent.html" class="btn btn-primary">Child &amp; Adolescent Services</a>
-                        </div>
-                    </div>
-
-                    <div class="featured-care-visual reveal delay-1">
-                        <div class="care-visual-backdrop"></div>
-                        <div class="care-image-frame">
-                            <img src="images/service_child.jpg" alt="Child and adolescent care session"
-                                class="care-main-img">
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Column 2: Adult Mental Health -->
-                <div class="featured-care-grid" style="align-items: center;">
-                    <div class="featured-care-visual reveal">
-                        <div class="care-visual-backdrop" style="left: 20px; right: -20px;"></div>
-                        <div class="care-image-frame">
-                            <img src="images/service_adult.jpg" alt="Adult mental health consultation"
-                                class="care-main-img">
-                        </div>
-                    </div>
-
-                    <div class="featured-care-text reveal delay-1">
-                        <span class="section-eyebrow text-gold">AGES 18 AND ABOVE</span>
-                        <h3 class="section-heading" style="font-size: 2.1rem; margin-bottom: 1rem;">Adult Mental Health
-                            Services</h3>
-                        <p class="featured-lead-desc">
-                            Mental health challenges can affect relationships, employment, physical health,
-                            independence, and overall quality of life. We focus on understanding your symptoms and how
-                            they impact daily functioning.
-                        </p>
-
-                        <div class="care-principles-list">
-                            <div class="principle-item">
-                                <div class="principle-icon">
-                                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                                        stroke-width="1.5">
-                                        <circle cx="12" cy="12" r="10"></circle>
-                                        <polyline points="12 6 12 12 14 14"></polyline>
-                                    </svg>
-                                </div>
-                                <div class="principle-content">
-                                    <h4>CONDITIONS EVALUATED</h4>
-                                    <p>Depression, Anxiety Disorders, ADHD, Bipolar &amp; Related Disorders, Borderline
-                                        Personality, and Schizophrenia &amp; Psychotic Disorders.</p>
-                                </div>
-                            </div>
-
-                            <div class="principle-item">
-                                <div class="principle-icon">
-                                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                                        stroke-width="1.5">
-                                        <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
-                                        <polyline points="22 4 12 14.01 9 11.01"></polyline>
-                                    </svg>
-                                </div>
-                                <div class="principle-content">
-                                    <h4>GOAL-ORIENTED WELLNESS</h4>
-                                    <p>Helping individuals achieve symptom stability, improve coping skills, and enhance
-                                        everyday functioning.</p>
-                                </div>
-                            </div>
-                        </div>
-
-                        <div style="margin-top: 2rem;">
-                            <a href="adult-mental-health.html" class="btn btn-primary">Adult Mental Health Services</a>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Why Choose Us Showcase (The 7 Pillars) -->
-        <section class="family-section section-padding bg-white" id="why-choose-us">
-            <div class="container">
-                <div class="family-grid">
-                    <div class="family-text-col reveal">
-                        <span class="section-eyebrow text-sage">WHY CHOOSE D &amp; A HOLDINGS</span>
-                        <h2 class="section-heading">
-                            Care centered on the whole person.<br>Built on trust &amp; dignity.
-                        </h2>
-                        <p class="family-lead-desc">
-                            Finding the right mental health provider is an important part of your journey toward
-                            emotional wellness. At D &amp; A Holdings Health Solutions LLC, we strive to provide a
-                            welcoming, respectful, and supportive environment where children, adolescents, adults, and
-                            families feel heard and valued.
-                        </p>
-                        <div class="family-checklist">
-                            <div class="check-item">
-                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                                    stroke-width="2.5">
-                                    <polyline points="20 6 9 17 4 12"></polyline>
-                                </svg>
-                                <span><strong>Individualized Care:</strong> Tailored to your history, strengths, and
-                                    goals.</span>
-                            </div>
-                            <div class="check-item">
-                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                                    stroke-width="2.5">
-                                    <polyline points="20 6 9 17 4 12"></polyline>
-                                </svg>
-                                <span><strong>Lifespan Expertise:</strong> Serving children &amp; adolescents (6&ndash;17) and adults (18 and above).</span>
-                            </div>
-                            <div class="check-item">
-                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                                    stroke-width="2.5">
-                                    <polyline points="20 6 9 17 4 12"></polyline>
-                                </svg>
-                                <span><strong>Collaborative Treatment:</strong> Active involvement with you and your
-                                    care team.</span>
-                            </div>
-                            <div class="check-item">
-                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                                    stroke-width="2.5">
-                                    <polyline points="20 6 9 17 4 12"></polyline>
-                                </svg>
-                                <span><strong>Ongoing Support:</strong> Continuous evaluation, monitoring, and
-                                    guidance.</span>
-                            </div>
-                        </div>
-                        <div class="family-cta-wrap">
-                            <a href="why-choose-us.html" class="btn btn-primary">Discover Why Patients Choose Us</a>
-                        </div>
-                    </div>
-
-                    <div class="family-visual-col reveal delay-1">
-                        <div class="family-image-wrapper">
-                            <img src="images/why_choose_main.jpg"
-                                alt="Supportive family consultation at D&amp;A Holdings" class="family-img">
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Conditions We Evaluate and Treat (Preview Grid) -->
-        <section class="section-padding bg-ivory" id="conditions-preview">
-            <div class="container">
-                <div class="section-header-center reveal">
-                    <span class="section-eyebrow text-gold">CONDITIONS WE TREAT</span>
-                    <h2 class="section-heading">Support for emotional &amp; psychiatric difficulties.</h2>
-                    <p class="section-subtext">
-                        We evaluate and treat a broad range of psychiatric, mood, and behavioral concerns with
-                        evidence-informed approaches.
-                    </p>
-                </div>
-
-                <div class="checklist-grid checklist-grid-3col reveal" style="margin-top: 2rem;">
-                    <div class="checklist-card">
-                        <div class="check-icon-circle" aria-hidden="true">
-                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                                <circle cx="12" cy="12" r="10"></circle>
-                                <circle cx="12" cy="12" r="6"></circle>
-                                <circle cx="12" cy="12" r="2"></circle>
-                            </svg>
-                        </div>
-                        <div>
-                            <h4>ADHD (Youth &amp; Adult)</h4>
-                            <p>Attention, concentration, executive function, and impulse management.</p>
-                        </div>
-                    </div>
-
-                    <div class="checklist-card">
-                        <div class="check-icon-circle" aria-hidden="true">
-                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                                <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"></polyline>
-                            </svg>
-                        </div>
-                        <div>
-                            <h4>Anxiety Disorders</h4>
-                            <p>Excessive worry, nervousness, restlessness, and physical tension.</p>
-                        </div>
-                    </div>
-
-                    <div class="checklist-card">
-                        <div class="check-icon-circle" aria-hidden="true">
-                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                                <line x1="8" y1="19" x2="8" y2="21"></line>
-                                <line x1="8" y1="13" x2="8" y2="15"></line>
-                                <line x1="16" y1="19" x2="16" y2="21"></line>
-                                <line x1="16" y1="13" x2="16" y2="15"></line>
-                                <line x1="12" y1="21" x2="12" y2="23"></line>
-                                <line x1="12" y1="15" x2="12" y2="17"></line>
-                                <path d="M20 16.58A5 5 0 0 0 18 7h-1.26A8 8 0 1 0 4 15.25"></path>
-                            </svg>
-                        </div>
-                        <div>
-                            <h4>Depressive Disorders</h4>
-                            <p>Low mood, motivation, energy changes, and sleep disruptions.</p>
-                        </div>
-                    </div>
-
-                    <div class="checklist-card">
-                        <div class="check-icon-circle" aria-hidden="true">
-                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                                <path d="m16 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"></path>
-                                <path d="m2 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"></path>
-                                <path d="M7 21h10"></path>
-                                <path d="M12 3v18"></path>
-                                <path d="M3 7h2c2 0 5-1 7-2 2 1 5 2 7 2h2"></path>
-                            </svg>
-                        </div>
-                        <div>
-                            <h4>Bipolar &amp; Related Disorders</h4>
-                            <p>Shifts in mood, energy, activity, and emotional regulation.</p>
-                        </div>
-                    </div>
-
-                    <div class="checklist-card">
-                        <div class="check-icon-circle" aria-hidden="true">
-                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                                <circle cx="12" cy="12" r="10"></circle>
-                                <path d="M8 14s1.5 2 4 2 4-2 4-2"></path>
-                                <line x1="9" y1="9" x2="9.01" y2="9"></line>
-                                <line x1="15" y1="9" x2="15.01" y2="9"></line>
-                            </svg>
-                        </div>
-                        <div>
-                            <h4>Childhood Behavioral Disorders</h4>
-                            <p>ODD, Conduct Disorder, and Disruptive Mood Dysregulation (DMDD).</p>
-                        </div>
-                    </div>
-
-                    <div class="checklist-card">
-                        <div class="check-icon-circle" aria-hidden="true">
-                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
-                                <polyline points="9 12 11 14 15 10"></polyline>
-                            </svg>
-                        </div>
-                        <div>
-                            <h4>Schizophrenia &amp; Psychotic Disorders</h4>
-                            <p>Careful assessment, medication monitoring, and relapse prevention.</p>
-                        </div>
-                    </div>
-                </div>
-
-                <div style="text-align: center; margin-top: 3rem;">
-                    <a href="conditions.html" class="btn btn-outline-navy">View All Conditions &amp; Clinical
-                        Details</a>
-                </div>
-            </div>
-        </section>
-
-        <!-- New Patient & Telehealth Spotlight Cards -->
-        <section class="section-padding bg-white" id="patient-resources">
-            <div class="container">
-                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 2.5rem;">
-                    <!-- Card 1: New Patient Information -->
-                    <div class="resource-card reveal" style="padding: 3rem 2.5rem;">
-                        <span class="resource-meta">FOR NEW CLIENTS</span>
-                        <h3 class="resource-title" style="font-size: 1.6rem;">Your First Appointment</h3>
-                        <p class="resource-desc">
-                            Your initial psychiatric evaluation gives your provider an opportunity to learn about your
-                            concerns, medical and psychiatric history, and recommend an individualized plan of care.
-                        </p>
-                        <div style="margin-bottom: 1.8rem;">
-                            <ul style="font-size: 0.92rem; color: var(--clr-text-muted); line-height: 1.8;">
-                                <li>&bull; What your provider reviews during assessment</li>
-                                <li>&bull; 9-point checklist of records to have ready</li>
-                                <li>&bull; Important details for minor patients</li>
-                            </ul>
-                        </div>
-                        <a href="new-patients.html" class="btn btn-primary" style="align-self: flex-start;">New Patient
-                            Guide &amp; Checklist</a>
-                    </div>
-
-                    <!-- Card 2: Telehealth Services -->
-                    <div class="resource-card reveal delay-1" style="padding: 3rem 2.5rem;">
-                        <span class="resource-meta">ACCESSIBLE CARE</span>
-                        <h3 class="resource-title" style="font-size: 1.6rem;">Telehealth Appointments</h3>
-                        <p class="resource-desc">
-                            When clinically appropriate, telehealth allows eligible clients to attend psychiatric
-                            evaluations and follow-ups securely from the privacy and comfort of home.
-                        </p>
-                        <div style="margin-bottom: 1.8rem;">
-                            <ul style="font-size: 0.92rem; color: var(--clr-text-muted); line-height: 1.8;">
-                                <li>&bull; Private & Secure Telehealth Care</li>
-                                <li>&bull; Convenient access with reliable connection</li>
-                                <li>&bull; Ongoing medication monitoring follow-ups</li>
-                            </ul>
-                        </div>
-                        <a href="telehealth.html" class="btn btn-outline-navy" style="align-self: flex-start;">Explore
-                            Telehealth Care</a>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Frequently Asked Questions (Homepage Preview Accordion) -->
-        <section class="faq-section section-padding bg-ivory" id="faq">
+        <!-- Simplified FAQ Section Linking to Full FAQ Page -->
+        <section class="faq-section section-padding bg-white" id="faq">
             <div class="container faq-container">
-                <div class="section-header-center reveal">
+                <div class="section-header-center reveal" style="margin-bottom: 0;">
                     <span class="section-eyebrow text-gold">QUESTIONS &amp; ANSWERS</span>
-                    <h2 class="section-heading">Frequently asked questions.</h2>
+                    <h2 class="section-heading">Have Questions About Our Services?</h2>
                     <p class="section-subtext">
-                        Clear, straightforward answers about our mental health services, evaluations, and medication
-                        management policies.
+                        Find answers to common questions about appointments, services, insurance, medication management, and telehealth.
                     </p>
-                </div>
-
-                <div class="faq-accordion reveal">
-                    <!-- FAQ 1 -->
-                    <div class="faq-item active">
-                        <button class="faq-trigger" aria-expanded="true">
-                            <span>What ages do you serve?</span>
-                            <span class="faq-icon">-</span>
-                        </button>
-                        <div class="faq-content">
-                            <p>D &amp; A Holdings Health Solutions LLC provides mental health services to children and
-                                adolescents ages 6&ndash;17 and adults and older adults (ages 18 and above).</p>
-                        </div>
+                    <div style="margin-top: 2rem;">
+                        <a href="faq.html" class="btn btn-primary">View All FAQs</a>
                     </div>
-
-                    <!-- FAQ 2 -->
-                    <div class="faq-item">
-                        <button class="faq-trigger" aria-expanded="false">
-                            <span>What mental health conditions do you treat?</span>
-                            <span class="faq-icon">+</span>
-                        </button>
-                        <div class="faq-content">
-                            <p>We evaluate and treat a variety of psychiatric and behavioral conditions, including ADHD,
-                                depression, anxiety disorders, ODD, conduct disorder, DMDD, bipolar and related
-                                disorders, borderline personality disorder, schizophrenia, other psychotic disorders,
-                                and other mood or behavioral concerns within the scope of our services.</p>
-                        </div>
-                    </div>
-
-                    <!-- FAQ 3 -->
-                    <div class="faq-item">
-                        <button class="faq-trigger" aria-expanded="false">
-                            <span>Do you prescribe psychiatric medications?</span>
-                            <span class="faq-icon">+</span>
-                        </button>
-                        <div class="faq-content">
-                            <p>When clinically appropriate, qualified psychiatric providers may prescribe medication and
-                                provide ongoing medication-management services.</p>
-                        </div>
-                    </div>
-
-                    <!-- FAQ 4 -->
-                    <div class="faq-item">
-                        <button class="faq-trigger" aria-expanded="false">
-                            <span>Will I automatically receive medication at my first appointment?</span>
-                            <span class="faq-icon">+</span>
-                        </button>
-                        <div class="faq-content">
-                            <p>No. Medication recommendations are based on the results of your psychiatric evaluation,
-                                clinical needs, medical considerations, and other relevant factors. An evaluation does
-                                not guarantee that we will prescribe a particular medication.</p>
-                        </div>
-                    </div>
-                </div>
-
-                <div style="text-align: center; margin-top: 2.5rem;">
-                    <a href="faq.html" class="editorial-link" style="justify-content: center;">
-                        <span>View All Frequently Asked Questions (8 Q&amp;As)</span>
-                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                            stroke-width="2">
-                            <line x1="5" y1="12" x2="19" y2="12"></line>
-                            <polyline points="12 5 19 12 12 19"></polyline>
-                        </svg>
-                    </a>
                 </div>
             </div>
         </section>
