@@ -2527,7 +2527,9 @@ h1, h2, h3, h4, h5, h6 {
     gap: 0.45rem 0.55rem;
     margin-top: 0;
     margin-left: auto;
-    flex-shrink: 0;
+    flex-shrink: 1;
+    min-width: 0;
+    max-width: 100%;
 }
 
 .footer-legal-links a {
@@ -5487,5 +5489,172 @@ button,
 
     .onboarding-step-footer .btn {
         width: 100%;
+    }
+}
+
+/* ==========================================================================
+   NOTICE OF PRIVACY PRACTICES (NPP) DEDICATED PAGE
+   ========================================================================== */
+#npp-intro,
+#npp-download,
+#official-npp-document,
+#npp-contact {
+    scroll-margin-top: 130px;
+}
+
+.npp-card-stack {
+    display: flex;
+    flex-direction: column;
+    gap: 1.75rem;
+}
+
+.npp-download-card {
+    background: var(--clr-ivory);
+    border: 1px solid var(--clr-border);
+    border-left: 4px solid var(--clr-deep-teal);
+    border-radius: 14px;
+    padding: 2.25rem 2.5rem;
+    box-shadow: var(--shadow-card);
+}
+
+.npp-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+    padding: 0.34rem 0.9rem;
+    border-radius: 9999px;
+    background: rgba(196, 164, 106, 0.16);
+    color: #8a6c2f;
+    font-size: 0.74rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    margin-bottom: 1rem;
+}
+
+.npp-card-title {
+    font-family: var(--font-heading);
+    font-size: 1.55rem;
+    color: var(--clr-navy);
+    line-height: 1.28;
+    margin-bottom: 0.75rem;
+}
+
+.npp-card-text {
+    font-size: 16px !important;
+    color: var(--clr-charcoal);
+    line-height: 1.72;
+    margin: 0 0 1.25rem 0;
+}
+
+.npp-actions-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.9rem;
+}
+
+.npp-download-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.55rem;
+    text-align: center;
+    text-decoration: none;
+}
+
+.npp-download-btn svg {
+    flex-shrink: 0;
+}
+
+.npp-status-notice {
+    margin-top: 1.25rem;
+    padding: 1rem 1.25rem;
+    background-color: var(--clr-white);
+    border: 1px solid var(--clr-border-light);
+    border-left: 3px solid var(--clr-gold);
+    border-radius: 0 8px 8px 0;
+    transition: box-shadow 0.25s ease, border-color 0.25s ease, background-color 0.25s ease;
+}
+
+.npp-status-notice.is-highlighted {
+    background-color: #fffdf7;
+    border-color: var(--clr-gold);
+    box-shadow: 0 6px 18px rgba(196, 164, 106, 0.2);
+}
+
+.npp-status-title {
+    font-size: 0.95rem !important;
+    font-weight: 600;
+    color: var(--clr-navy);
+    margin: 0 0 0.25rem 0;
+}
+
+.npp-status-sub {
+    font-size: 0.9rem !important;
+    color: var(--clr-text-muted);
+    line-height: 1.6;
+    margin: 0;
+}
+
+.npp-placeholder-box {
+    background: var(--clr-white);
+    border: 1px dashed rgba(23, 107, 112, 0.35);
+    border-radius: 14px;
+    padding: 2.35rem 2.5rem;
+    box-shadow: var(--shadow-soft);
+}
+
+.npp-placeholder-meta {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1rem;
+    margin: 1.35rem 0;
+    padding: 1.15rem 1.35rem;
+    background: var(--clr-ivory-light);
+    border: 1px solid var(--clr-border-light);
+    border-radius: 10px;
+}
+
+.npp-meta-item strong {
+    display: block;
+    font-size: 0.74rem;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--clr-deep-teal);
+    margin-bottom: 0.2rem;
+}
+
+.npp-meta-item span {
+    font-size: 0.95rem;
+    color: var(--clr-charcoal);
+}
+
+.npp-placeholder-body {
+    padding: 1.4rem 1.5rem;
+    background: var(--clr-ivory);
+    border-radius: 10px;
+    border-left: 4px solid var(--clr-gold);
+}
+
+@media (max-width: 1024px) {
+    .npp-placeholder-meta {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 767px) {
+    .npp-download-card,
+    .npp-placeholder-box {
+        padding: 1.5rem 1.25rem;
+    }
+
+    .npp-actions-row .btn,
+    .npp-download-btn {
+        width: 100%;
+        padding: 0.85rem 1.25rem;
+        font-size: 0.8rem;
+        line-height: 1.4;
+        text-align: center;
     }
 }
