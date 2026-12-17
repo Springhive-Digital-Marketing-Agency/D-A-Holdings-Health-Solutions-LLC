@@ -7,15 +7,14 @@ document.addEventListener('DOMContentLoaded', () => {
 
     /* ==========================================================================
        0. DIRECT ICANOTES PATIENT PORTAL URL CONFIGURATION
-       Once the client supplies the direct ICANotes portal URL, set directIcanotesUrl
-       below to update all portal links marked with [data-portal-link="icanotes"].
+       All Patient Portal anchors marked with [data-portal-link="icanotes"] resolve
+       to the verified direct ICANotes Patient Portal URL below.
        ========================================================================== */
     const ICANOTES_PORTAL_CONFIG = {
-        directIcanotesUrl: '',
-        temporaryUrl: 'https://shorturl.at/UQvm4'
+        directIcanotesUrl: 'https://myportal.icanotes.com/quick-share/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0ZW5hbnRJZCI6IjczMjljMzU5LWI2MzEtNGRjMi04ZDM0LTgwYzJiNjljODkyMyIsInByYWN0aWNlSWQiOjEwMzQ5fQ.XQzJnhqayyLw2tFv7uGLYx-PC1YObYO0-XR90X0kA0M'
     };
 
-    const resolvedPortalUrl = ICANOTES_PORTAL_CONFIG.directIcanotesUrl.trim() || ICANOTES_PORTAL_CONFIG.temporaryUrl;
+    const resolvedPortalUrl = (ICANOTES_PORTAL_CONFIG.directIcanotesUrl || '').trim();
     if (resolvedPortalUrl) {
         document.querySelectorAll('[data-portal-link="icanotes"]').forEach(link => {
             link.setAttribute('href', resolvedPortalUrl);
