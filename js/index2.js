@@ -6,6 +6,23 @@
 document.addEventListener('DOMContentLoaded', () => {
 
     /* ==========================================================================
+       0. DIRECT ICANOTES PATIENT PORTAL URL CONFIGURATION
+       Once the client supplies the direct ICANotes portal URL, set directIcanotesUrl
+       below to update all portal links marked with [data-portal-link="icanotes"].
+       ========================================================================== */
+    const ICANOTES_PORTAL_CONFIG = {
+        directIcanotesUrl: '',
+        temporaryUrl: 'https://shorturl.at/UQvm4'
+    };
+
+    const resolvedPortalUrl = ICANOTES_PORTAL_CONFIG.directIcanotesUrl.trim() || ICANOTES_PORTAL_CONFIG.temporaryUrl;
+    if (resolvedPortalUrl) {
+        document.querySelectorAll('[data-portal-link="icanotes"]').forEach(link => {
+            link.setAttribute('href', resolvedPortalUrl);
+        });
+    }
+
+    /* ==========================================================================
        1. STICKY HEADER & SCROLL BEHAVIOR
        ========================================================================== */
     const siteHeader = document.getElementById('siteHeader');
