@@ -376,60 +376,13 @@ document.addEventListener('DOMContentLoaded', () => {
     });
 
     /* ==========================================================================
-       10. NOTICE OF PRIVACY PRACTICES PDF DOWNLOAD HANDLER
+       10. NOTICE OF PRIVACY PRACTICES PRINT & PDF ACTIONS
        ========================================================================== */
-    const nppDownloadBtn = document.getElementById('nppDownloadBtn');
-    const nppStatusNotice = document.getElementById('nppStatusNotice');
-    const nppStatusTitle = document.getElementById('nppStatusTitle');
-
-    if (nppDownloadBtn && nppStatusNotice) {
-        nppDownloadBtn.addEventListener('click', async (e) => {
-            const pdfUrl = nppDownloadBtn.getAttribute('data-pdf-url') || nppDownloadBtn.getAttribute('href');
-            if (!pdfUrl) return;
-
-            e.preventDefault();
-            let pdfAvailable = false;
-
-            if (window.location.protocol !== 'file:') {
-                const controller = typeof AbortController !== 'undefined' ? new AbortController() : null;
-                const timeoutId = controller ? setTimeout(() => controller.abort(), 1500) : null;
-                try {
-                    const response = await fetch(pdfUrl, {
-                        method: 'HEAD',
-                        cache: 'no-store',
-                        signal: controller ? controller.signal : undefined
-                    });
-                    const contentType = (response.headers.get('content-type') || '').toLowerCase();
-                    if (response.ok && !contentType.includes('text/html') && !contentType.includes('text/plain')) {
-                        pdfAvailable = true;
-                    }
-                } catch (err) {
-                    pdfAvailable = false;
-                } finally {
-                    if (timeoutId) clearTimeout(timeoutId);
-                }
-            }
-
-            if (pdfAvailable) {
-                const tempLink = document.createElement('a');
-                tempLink.href = pdfUrl;
-                tempLink.setAttribute('download', 'notice-of-privacy-practices.pdf');
-                tempLink.target = '_blank';
-                tempLink.rel = 'noopener noreferrer';
-                document.body.appendChild(tempLink);
-                tempLink.click();
-                document.body.removeChild(tempLink);
-            } else {
-                if (nppStatusTitle) {
-                    nppStatusTitle.textContent = 'The official Notice of Privacy Practices document will be available soon.';
-                }
-                nppStatusNotice.classList.remove('is-highlighted');
-                void nppStatusNotice.offsetWidth;
-                nppStatusNotice.classList.add('is-highlighted');
-                nppStatusNotice.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
-            }
+    document.querySelectorAll('[data-print-npp]').forEach(printBtn => {
+        printBtn.addEventListener('click', () => {
+            window.print();
         });
-    }
+    });
 
 });
 

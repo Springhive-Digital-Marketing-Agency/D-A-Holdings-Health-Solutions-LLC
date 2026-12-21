@@ -5501,8 +5501,18 @@ button,
    ========================================================================== */
 #npp-intro,
 #npp-download,
-#official-npp-document,
-#npp-contact {
+#npp-overview,
+#npp-document,
+#section-1,
+#section-2,
+#section-3,
+#section-4,
+#section-5,
+#section-6,
+#section-7,
+#section-8,
+#section-9,
+#section-10 {
     scroll-margin-top: 130px;
 }
 
@@ -5660,6 +5670,445 @@ button,
         font-size: 0.8rem;
         line-height: 1.4;
         text-align: center;
+    }
+}
+
+/* Comprehensive Document-Style NPP Layout */
+.npp-doc-shell {
+    max-width: 1080px;
+    margin: 0 auto;
+}
+
+.npp-doc-topbar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    margin-bottom: 1.75rem;
+}
+
+.npp-doc-actions-inline {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+.npp-back-btn,
+.npp-print-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    text-decoration: none;
+}
+
+.npp-doc-meta-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 1rem;
+    margin: 1.5rem 0;
+    padding: 1.25rem 1.5rem;
+    background: var(--clr-ivory);
+    border: 1px solid var(--clr-border);
+    border-radius: 12px;
+}
+
+.npp-toc-card {
+    background: var(--clr-ivory-light);
+    border: 1px solid var(--clr-border);
+    border-left: 4px solid var(--clr-deep-teal);
+    border-radius: 14px;
+    padding: 1.75rem 2rem;
+    box-shadow: 0 4px 16px rgba(16, 78, 82, 0.04);
+}
+
+.npp-toc-list {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.65rem 2rem;
+    list-style: none;
+    padding: 0;
+    margin: 0.9rem 0 0 0;
+}
+
+.npp-toc-list a {
+    display: inline-flex;
+    align-items: baseline;
+    gap: 0.45rem;
+    color: var(--clr-deep-teal);
+    font-weight: 500;
+    font-size: 0.95rem;
+    text-decoration: none;
+    line-height: 1.45;
+    transition: color 0.2s ease;
+}
+
+.npp-toc-list a:hover {
+    color: var(--clr-navy-dark);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+.npp-section-card {
+    background: var(--clr-white);
+    border: 1px solid var(--clr-border);
+    border-radius: 14px;
+    padding: 2.25rem 2.5rem;
+    box-shadow: 0 6px 24px rgba(16, 78, 82, 0.05);
+    scroll-margin-top: 125px;
+}
+
+.npp-section-head {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    border-bottom: 1px solid rgba(196, 164, 106, 0.38);
+    padding-bottom: 0.9rem;
+    margin-bottom: 1.35rem;
+}
+
+.npp-section-heading {
+    font-family: var(--font-heading);
+    font-size: clamp(1.38rem, 2.2vw, 1.75rem);
+    color: var(--clr-navy-dark);
+    line-height: 1.28;
+    margin: 0;
+}
+
+.npp-doc-list {
+    margin: 0.5rem 0 1.25rem 0;
+    padding-left: 1.35rem;
+    color: var(--clr-text-main);
+    font-size: 16px;
+    line-height: 1.75;
+}
+
+.npp-doc-list li {
+    margin-bottom: 0.55rem;
+}
+
+.npp-doc-list li:last-child {
+    margin-bottom: 0;
+}
+
+.npp-subsection-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.15rem;
+    margin: 1.15rem 0 1.35rem;
+}
+
+.npp-subsection-item {
+    background: var(--clr-ivory-light);
+    border: 1px solid var(--clr-border-light);
+    border-top: 3px solid var(--clr-deep-teal);
+    border-radius: 10px;
+    padding: 1.2rem 1.35rem;
+}
+
+.npp-subsection-item h3 {
+    font-family: var(--font-heading);
+    font-size: 1.12rem;
+    color: var(--clr-deep-teal);
+    margin: 0 0 0.5rem 0;
+    line-height: 1.32;
+}
+
+.npp-subsection-item p {
+    font-size: 0.95rem;
+    color: var(--clr-text-main);
+    line-height: 1.68;
+    margin: 0;
+}
+
+.npp-callout-clinical {
+    background: var(--clr-sage-subtle);
+    border: 1px solid rgba(168, 196, 177, 0.7);
+    border-left: 4px solid var(--clr-deep-teal);
+    border-radius: 0 10px 10px 0;
+    padding: 1.15rem 1.35rem;
+    margin: 1.15rem 0;
+    color: var(--clr-text-main);
+    font-size: 0.96rem;
+    line-height: 1.7;
+}
+
+.npp-placeholder-inline {
+    background: #fdf9ef;
+    border: 1px dashed #b9934f;
+    border-left: 4px solid var(--clr-gold);
+    border-radius: 8px;
+    padding: 1rem 1.25rem;
+    margin: 1.1rem 0 0 0;
+    color: #544019;
+    font-size: 0.94rem;
+    line-height: 1.65;
+}
+
+.npp-placeholder-tag {
+    display: inline-block;
+    font-family: var(--font-body);
+    font-size: 0.82rem;
+    font-weight: 600;
+    color: #7c5b1f;
+    background: rgba(196, 164, 106, 0.2);
+    border: 1px solid rgba(196, 164, 106, 0.45);
+    padding: 0.14rem 0.48rem;
+    border-radius: 5px;
+    line-height: 1.45;
+}
+
+.npp-complaint-channels {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.25rem;
+    margin: 1.1rem 0 1.25rem;
+}
+
+.npp-contact-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.25rem;
+    margin-top: 1rem;
+}
+
+.npp-contact-panel {
+    background: var(--clr-ivory);
+    border: 1px solid var(--clr-border);
+    border-radius: 12px;
+    padding: 1.35rem 1.5rem;
+}
+
+.npp-contact-panel h3 {
+    font-family: var(--font-heading);
+    font-size: 1.15rem;
+    color: var(--clr-deep-teal);
+    margin: 0 0 0.75rem 0;
+}
+
+.npp-contact-panel ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    color: var(--clr-text-main);
+    font-size: 0.95rem;
+    line-height: 1.8;
+}
+
+.npp-doc-bottom-actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    padding-top: 0.5rem;
+}
+
+.npp-print-only-header {
+    display: none;
+}
+
+@media (max-width: 1024px) {
+    .npp-doc-meta-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .npp-subsection-grid,
+    .npp-complaint-channels,
+    .npp-contact-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 767px) {
+    .npp-doc-meta-grid,
+    .npp-toc-list {
+        grid-template-columns: 1fr;
+    }
+
+    .npp-section-card,
+    .npp-toc-card {
+        padding: 1.5rem 1.2rem;
+    }
+
+    .npp-doc-meta-grid,
+    .npp-contact-panel {
+        padding: 1.15rem 1.1rem;
+    }
+
+    .npp-doc-topbar .btn,
+    .npp-doc-actions-inline,
+    .npp-doc-bottom-actions .btn,
+    .npp-actions-row,
+    .npp-actions-row .btn {
+        width: 100%;
+        justify-content: center;
+    }
+}
+
+@media print {
+    @page {
+        size: letter portrait;
+        margin: 0.65in 0.62in 0.72in 0.62in;
+
+        @bottom-left {
+            content: "D & A Holdings Health Solutions LLC  ·  11315 Pembrooke Square, Suite 110, Waldorf, MD 20603  ·  240-917-6203";
+            font-size: 7.5pt;
+            color: #4f6368;
+            white-space: nowrap;
+        }
+
+        @bottom-right {
+            content: "Page " counter(page) " of " counter(pages);
+            font-size: 7.5pt;
+            font-weight: 700;
+            color: #0e4b53;
+            white-space: nowrap;
+        }
+    }
+
+    * {
+        -webkit-print-color-adjust: exact !important;
+        print-color-adjust: exact !important;
+    }
+
+    body {
+        background: #ffffff !important;
+        color: #1a282b !important;
+        font-size: 9.5pt !important;
+        line-height: 1.45 !important;
+    }
+
+    .site-header,
+    .mobile-drawer,
+    .banner-hero-section,
+    .npp-doc-topbar,
+    .npp-toc-card,
+    .npp-download-card,
+    .crisis-top-bar,
+    .site-footer {
+        display: none !important;
+    }
+
+    .npp-print-only-header {
+        display: flex !important;
+        align-items: center;
+        justify-content: space-between;
+        gap: 1rem;
+        padding-bottom: 0.55rem;
+        margin-bottom: 0.75rem;
+        border-bottom: 2px solid #0e4b53;
+    }
+
+    .npp-print-only-header h1 {
+        font-family: Georgia, "Times New Roman", serif !important;
+        font-size: 17pt !important;
+        color: #0e4b53 !important;
+        margin: 0.1rem 0 0 0 !important;
+    }
+
+    #npp-overview .section-header-center {
+        margin-bottom: 0.65rem !important;
+        text-align: left !important;
+    }
+
+    #npp-overview .section-heading {
+        font-size: 13pt !important;
+        margin-bottom: 0.25rem !important;
+    }
+
+    #npp-overview .section-subtext,
+    .npp-card-text,
+    .npp-doc-list,
+    .npp-subsection-item p,
+    .npp-callout-clinical,
+    .npp-contact-panel li,
+    .npp-complaint-channels p {
+        font-size: 9pt !important;
+        line-height: 1.42 !important;
+    }
+
+    main,
+    .section-padding,
+    #npp-overview,
+    #npp-document,
+    .container,
+    .npp-doc-shell {
+        max-width: 100% !important;
+        width: 100% !important;
+        padding: 0 !important;
+        margin: 0 !important;
+        background: #ffffff !important;
+        border: none !important;
+    }
+
+    .npp-doc-meta-grid,
+    .npp-subsection-grid,
+    .npp-contact-grid {
+        grid-template-columns: repeat(2, 1fr) !important;
+        gap: 0.55rem !important;
+        margin: 0.55rem 0 !important;
+    }
+
+    .npp-complaint-channels {
+        grid-template-columns: 1fr !important;
+        gap: 0.55rem !important;
+    }
+
+    .npp-subsection-item,
+    .npp-contact-panel,
+    .npp-meta-item,
+    .npp-callout-clinical {
+        padding: 0.6rem 0.75rem !important;
+        margin: 0.45rem 0 !important;
+    }
+
+    .npp-section-card {
+        box-shadow: none !important;
+        border: none !important;
+        border-top: 1px solid #cbd5e1 !important;
+        border-radius: 0 !important;
+        margin-bottom: 0.65rem !important;
+        padding: 0.55rem 0 !important;
+    }
+
+    .npp-section-head {
+        margin-bottom: 0.45rem !important;
+        padding-bottom: 0.35rem !important;
+    }
+
+    .npp-section-heading {
+        font-size: 12.5pt !important;
+    }
+
+    #section-1.npp-section-card {
+        border-top: none !important;
+    }
+
+    .npp-section-head,
+    .npp-section-head + .npp-card-text {
+        break-after: avoid;
+        page-break-after: avoid;
+        break-inside: avoid;
+        page-break-inside: avoid;
+    }
+
+    .npp-doc-meta-grid,
+    .npp-subsection-item,
+    .npp-contact-panel,
+    .npp-placeholder-inline,
+    .npp-doc-list li,
+    .npp-callout-clinical li {
+        box-shadow: none !important;
+        break-inside: avoid;
+        page-break-inside: avoid;
+    }
+
+    .reveal {
+        opacity: 1 !important;
+        transform: none !important;
     }
 }
 
