@@ -6536,6 +6536,30 @@ button,
     background-color: rgba(244, 244, 240, 0.7);
 }
 
+/* Keep NPP View/Download buttons clearly visible in full brand styling while disabled pending official PDF */
+.npp-simple-card .npp-actions-row .btn[disabled],
+.npp-simple-card .npp-actions-row .btn:disabled {
+    opacity: 1;
+    cursor: not-allowed;
+    pointer-events: auto;
+    transform: none !important;
+}
+
+.npp-simple-card .npp-actions-row .btn-primary[disabled],
+.npp-simple-card .npp-actions-row .btn-primary:disabled {
+    background-color: var(--clr-deep-teal);
+    border-color: var(--clr-deep-teal);
+    color: var(--clr-white);
+    box-shadow: 0 4px 15px rgba(23, 107, 112, 0.22);
+}
+
+.npp-simple-card .npp-actions-row .btn-outline-navy[disabled],
+.npp-simple-card .npp-actions-row .btn-outline-navy:disabled {
+    background-color: transparent;
+    border-color: var(--clr-deep-teal);
+    color: var(--clr-deep-teal);
+}
+
 .program-status-band {
     background: var(--clr-warm-ivory);
     border: 1px solid var(--clr-border-light);
