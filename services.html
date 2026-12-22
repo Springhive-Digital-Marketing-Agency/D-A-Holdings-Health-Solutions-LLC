@@ -12,7 +12,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
     
     <!-- Main Stylesheet -->
-    <link rel="stylesheet" href="css/index2.css?v=20261219">
+    <link rel="stylesheet" href="css/index2.css?v=20261222b">
 </head>
 <body>
     <!-- Main Header -->
@@ -142,6 +142,73 @@
     <main id="mainContent">
         <section class="services-section section-padding bg-white" id="services-overview">
             <div class="container">
+                <!-- Program Operational Status Overview -->
+                <div class="program-status-band reveal" aria-label="Program Operational Status">
+                    <div class="program-status-band-header">
+                        <h2 class="program-status-band-title">Program Operational Status</h2>
+                        <p class="program-status-band-note">Appointments and patient inquiries are currently open for OMHC services only.</p>
+                    </div>
+                    <div class="program-status-grid">
+                        <!-- OMHC -->
+                        <article class="program-status-card program-status-card--active" id="omhc-service">
+                            <div>
+                                <span class="program-status-badge program-status-badge--active">
+                                    <span class="program-status-dot" aria-hidden="true"></span>
+                                    Currently Operational
+                                </span>
+                                <h3 class="program-status-code">Outpatient Mental Health Center (OMHC)</h3>
+                                <p class="program-status-subtitle">Active Service &bull; Telehealth Available</p>
+                                <p class="program-status-desc">
+                                    Our Outpatient Mental Health Center (OMHC) clinical services listed below are currently operational via secure telehealth. Visitors may inquire or request an appointment.
+                                </p>
+                            </div>
+                            <div class="program-status-footer">
+                                <a href="book-appointment.html" class="service-cta">
+                                    <span>Request an Appointment</span>
+                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                                        <line x1="5" y1="12" x2="19" y2="12"></line>
+                                        <polyline points="12 5 19 12 12 19"></polyline>
+                                    </svg>
+                                </a>
+                            </div>
+                        </article>
+
+                        <!-- PRP -->
+                        <article class="program-status-card program-status-card--upcoming" id="prp-program">
+                            <div>
+                                <span class="program-status-badge program-status-badge--soon">
+                                    Coming Soon
+                                </span>
+                                <h3 class="program-status-code">Psychiatric Rehabilitation Program (PRP)</h3>
+                                <p class="program-status-subtitle">Not Yet Operational</p>
+                                <p class="program-status-desc">
+                                    Our Psychiatric Rehabilitation Program (PRP) is not yet operational. Enrollment and program referrals are not open at this time.
+                                </p>
+                            </div>
+                            <div class="program-status-footer">
+                                <p class="program-status-pending-note">Updates will be posted when PRP services become operational.</p>
+                            </div>
+                        </article>
+
+                        <!-- IOP -->
+                        <article class="program-status-card program-status-card--upcoming" id="iop-program">
+                            <div>
+                                <span class="program-status-badge program-status-badge--soon">
+                                    Coming Soon
+                                </span>
+                                <h3 class="program-status-code">Intensive Outpatient Program (IOP)</h3>
+                                <p class="program-status-subtitle">Not Yet Operational</p>
+                                <p class="program-status-desc">
+                                    Our Intensive Outpatient Program (IOP) is not yet operational. Enrollment and program admissions are not open at this time.
+                                </p>
+                            </div>
+                            <div class="program-status-footer">
+                                <p class="program-status-pending-note">Updates will be posted when IOP services become operational.</p>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+
                 <div class="services-grid">
                     <!-- Service 1 -->
                     <div class="service-block reveal" id="evaluations">

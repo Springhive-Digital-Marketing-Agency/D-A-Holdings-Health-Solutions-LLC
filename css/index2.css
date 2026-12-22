@@ -6506,3 +6506,272 @@ button,
         font-size: 0.8rem;
     }
 }
+
+/* ==========================================================================
+   23. PROGRAM OPERATIONAL STATUS & DISABLED BUTTON STATES
+   ========================================================================== */
+.btn[disabled],
+.btn:disabled,
+.btn.is-disabled {
+    opacity: 0.56;
+    cursor: not-allowed;
+    pointer-events: none;
+    transform: none !important;
+    box-shadow: none !important;
+}
+
+.btn-primary[disabled],
+.btn-primary:disabled,
+.btn-primary.is-disabled {
+    background-color: #7c9597;
+    border-color: #7c9597;
+    color: #ffffff;
+}
+
+.btn-outline-navy[disabled],
+.btn-outline-navy:disabled,
+.btn-outline-navy.is-disabled {
+    color: #6c7f81;
+    border-color: #b7c5c6;
+    background-color: rgba(244, 244, 240, 0.7);
+}
+
+.program-status-band {
+    background: var(--clr-warm-ivory);
+    border: 1px solid var(--clr-border-light);
+    border-radius: 16px;
+    padding: 1.75rem 2rem;
+    margin-bottom: 3rem;
+}
+
+.program-status-band-header {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem 1.5rem;
+    margin-bottom: 1.35rem;
+    padding-bottom: 1rem;
+    border-bottom: 1px solid var(--clr-border-light);
+}
+
+.program-status-band-title {
+    font-family: var(--font-heading);
+    font-size: 1.35rem;
+    color: var(--clr-navy);
+    margin: 0;
+}
+
+.program-status-band-note {
+    margin: 0;
+    font-size: 0.92rem;
+    color: var(--clr-text-muted);
+}
+
+.program-status-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1.25rem;
+}
+
+.program-status-card {
+    background: var(--clr-white);
+    border: 1px solid var(--clr-border-light);
+    border-radius: 12px;
+    padding: 1.45rem 1.5rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 1rem;
+    transition: box-shadow 0.25s ease;
+}
+
+.program-status-card--active {
+    border-top: 3px solid var(--clr-deep-teal);
+    box-shadow: 0 6px 20px rgba(16, 78, 82, 0.06);
+}
+
+.program-status-card--upcoming {
+    background: #fbfaf7;
+    border-top: 3px solid var(--clr-gold);
+}
+
+.program-status-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+    width: fit-content;
+    padding: 0.3rem 0.8rem;
+    border-radius: 9999px;
+    font-size: 0.74rem;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    margin-bottom: 0.7rem;
+}
+
+.program-status-badge--active {
+    background: rgba(23, 107, 112, 0.11);
+    color: var(--clr-deep-teal);
+}
+
+.program-status-badge--soon {
+    background: rgba(196, 164, 106, 0.18);
+    color: #82642a;
+}
+
+.program-status-dot {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: currentColor;
+    flex-shrink: 0;
+}
+
+.program-status-code {
+    font-family: var(--font-heading);
+    font-size: 1.18rem;
+    color: var(--clr-navy);
+    margin: 0 0 0.25rem;
+    line-height: 1.3;
+}
+
+.program-status-subtitle {
+    font-size: 0.86rem;
+    font-weight: 600;
+    color: var(--clr-deep-teal);
+    margin: 0 0 0.65rem;
+}
+
+.program-status-card--upcoming .program-status-subtitle {
+    color: var(--clr-text-muted);
+}
+
+.program-status-desc {
+    font-size: 0.92rem;
+    color: var(--clr-charcoal);
+    line-height: 1.6;
+    margin: 0;
+}
+
+.program-status-footer {
+    padding-top: 0.85rem;
+    border-top: 1px solid rgba(0, 0, 0, 0.06);
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.75rem 1.25rem;
+}
+
+.program-status-pending-note {
+    font-size: 0.84rem;
+    font-weight: 500;
+    color: #716755;
+    margin: 0;
+    line-height: 1.45;
+}
+
+.program-status-inline-note {
+    background: var(--clr-warm-ivory);
+    border: 1px solid var(--clr-border-light);
+    border-left: 4px solid var(--clr-deep-teal);
+    border-radius: 0 10px 10px 0;
+    padding: 1rem 1.35rem;
+    margin-top: 1.35rem;
+    font-size: 0.93rem;
+    color: var(--clr-charcoal);
+    line-height: 1.65;
+    text-align: left;
+}
+
+.program-status-inline-note p {
+    margin: 0;
+}
+
+.program-status-inline-note p + p {
+    margin-top: 0.45rem;
+}
+
+@media (max-width: 991px) {
+    .program-status-band {
+        padding: 1.5rem 1.35rem;
+    }
+
+    .program-status-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 575px) {
+    .program-status-band {
+        padding: 1.25rem 1rem;
+    }
+
+    .program-status-card {
+        padding: 1.25rem 1.15rem;
+    }
+}
+
+/* Pending-Approval Notice of Privacy Practices Simple Layout */
+.npp-simple-shell {
+    max-width: 920px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 1.75rem;
+}
+
+.npp-simple-card {
+    background: var(--clr-white);
+    border: 1px solid var(--clr-border-light);
+    border-radius: 16px;
+    padding: 2.15rem 2.25rem;
+    box-shadow: 0 8px 28px rgba(16, 78, 82, 0.05);
+}
+
+.npp-simple-card--placeholder {
+    background: var(--clr-warm-ivory);
+    border: 1.5px dashed rgba(196, 164, 106, 0.85);
+}
+
+.npp-simple-status-banner {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.85rem;
+    background: rgba(196, 164, 106, 0.14);
+    border: 1px solid rgba(196, 164, 106, 0.5);
+    border-radius: 12px;
+    padding: 1rem 1.25rem;
+    margin: 1.15rem 0 1.45rem;
+    color: #5b451c;
+    font-size: 0.94rem;
+    line-height: 1.6;
+}
+
+.npp-summary-placeholder-box {
+    background: var(--clr-white);
+    border: 1px dashed rgba(23, 107, 112, 0.35);
+    border-radius: 12px;
+    padding: 1.35rem 1.5rem;
+    margin-top: 1rem;
+    color: var(--clr-text-muted);
+    font-size: 0.96rem;
+    line-height: 1.7;
+}
+
+.npp-disabled-caption {
+    margin: 0.9rem 0 0;
+    font-size: 0.86rem;
+    color: var(--clr-text-muted);
+    font-style: italic;
+}
+
+@media (max-width: 767px) {
+    .npp-simple-card {
+        padding: 1.5rem 1.25rem;
+    }
+
+    .npp-simple-card .npp-actions-row .btn {
+        width: 100%;
+    }
+}
