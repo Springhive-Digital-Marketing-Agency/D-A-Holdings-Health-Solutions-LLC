@@ -5860,6 +5860,41 @@ button,
     line-height: 1.45;
 }
 
+.npp-draft-banner-inline {
+    background: #fef3f2;
+    border: 1px solid #d97770;
+    border-left: 4px solid #b42318;
+    border-radius: 8px;
+    padding: 0.8rem 1.15rem;
+    margin: 0.25rem 0 1.1rem 0;
+    color: #8e1e17;
+    font-size: 0.96rem;
+    font-weight: 700;
+    letter-spacing: 0.03em;
+}
+
+.npp-docx-h3 {
+    font-family: var(--font-heading);
+    font-size: 1.28rem;
+    color: var(--clr-deep-teal);
+    margin: 1.5rem 0 0.75rem 0;
+    padding-bottom: 0.4rem;
+    border-bottom: 1px solid rgba(196, 164, 106, 0.4);
+    scroll-margin-top: 125px;
+}
+
+.npp-contact-line-web {
+    background: var(--clr-ivory-light);
+    border: 1px solid var(--clr-border-light);
+    border-left: 3px solid var(--clr-gold);
+    border-radius: 8px;
+    padding: 0.7rem 1rem;
+    margin: 0.5rem 0;
+    color: var(--clr-text-main);
+    font-size: 0.96rem;
+    line-height: 1.55;
+}
+
 .npp-complaint-channels {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -5954,14 +5989,14 @@ button,
         margin: 0.65in 0.62in 0.72in 0.62in;
 
         @bottom-left {
-            content: "D & A Holdings Health Solutions LLC  ·  11315 Pembrooke Square, Suite 110, Waldorf, MD 20603  ·  240-917-6203";
+            content: "D & A Holdings Health Solutions LLC  ·  DRAFT — DO NOT PUBLISH UNTIL APPROVED";
             font-size: 7.5pt;
             color: #4f6368;
             white-space: nowrap;
         }
 
         @bottom-right {
-            content: "Page " counter(page) " of " counter(pages);
+            content: "DRAFT — For compliance review only — Page " counter(page) " of " counter(pages);
             font-size: 7.5pt;
             font-weight: 700;
             color: #0e4b53;
@@ -6083,8 +6118,38 @@ button,
         font-size: 12.5pt !important;
     }
 
-    #section-1.npp-section-card {
+    #section-1.npp-section-card,
+    #npp-page-1.npp-section-card {
         border-top: none !important;
+    }
+
+    .npp-docx-h3 {
+        font-size: 11.5pt !important;
+        margin: 0.65rem 0 0.35rem 0 !important;
+        padding-bottom: 0.2rem !important;
+        break-after: avoid;
+        page-break-after: avoid;
+    }
+
+    .npp-draft-banner-inline {
+        font-size: 8.8pt !important;
+        padding: 0.45rem 0.7rem !important;
+        margin: 0.25rem 0 0.55rem 0 !important;
+        break-inside: avoid;
+        page-break-inside: avoid;
+    }
+
+    .npp-contact-line-web {
+        font-size: 9pt !important;
+        padding: 0.35rem 0.6rem !important;
+        margin: 0.25rem 0 !important;
+        break-inside: avoid;
+        page-break-inside: avoid;
+    }
+
+    .npp-placeholder-tag {
+        font-size: 8pt !important;
+        padding: 0.08rem 0.32rem !important;
     }
 
     .npp-section-head,
