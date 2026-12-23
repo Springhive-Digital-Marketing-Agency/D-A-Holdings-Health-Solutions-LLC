@@ -6738,11 +6738,20 @@ button,
 
 /* Pending-Approval Notice of Privacy Practices Simple Layout */
 .npp-simple-shell {
-    max-width: 920px;
+    width: 100%;
+    max-width: 1400px;
     margin: 0 auto;
     display: flex;
     flex-direction: column;
     gap: 1.75rem;
+}
+
+/* Standardized 1400px Main Content Container for Single Compliance & Policy Pages */
+.container.single-page-container {
+    width: 100%;
+    max-width: 1400px;
+    margin-left: auto;
+    margin-right: auto;
 }
 
 .npp-simple-card {
@@ -6790,12 +6799,239 @@ button,
     font-style: italic;
 }
 
+.npp-official-doc-card {
+    border-top: 4px solid var(--clr-deep-teal);
+    background: linear-gradient(180deg, #ffffff 0%, #fcfbf8 100%);
+}
+
+.npp-doc-meta-strip {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.45rem 0.85rem;
+    padding: 0.75rem 1.1rem;
+    margin: 0.25rem 0 1.4rem;
+    background: var(--clr-warm-ivory);
+    border: 1px solid var(--clr-border-light);
+    border-radius: 10px;
+    font-size: 0.9rem;
+    color: var(--clr-charcoal);
+}
+
+.npp-meta-sep {
+    color: var(--clr-gold);
+    font-weight: 700;
+}
+
+.npp-simple-card .npp-actions-row .npp-print-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.55rem;
+}
+
 @media (max-width: 767px) {
     .npp-simple-card {
         padding: 1.5rem 1.25rem;
     }
 
+    .npp-doc-meta-strip {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0.25rem;
+    }
+
+    .npp-meta-sep {
+        display: none;
+    }
+
     .npp-simple-card .npp-actions-row .btn {
         width: 100%;
+    }
+}
+
+/* Patient Rights & Privacy Complaints Structured Components */
+.pr-informational-note {
+    margin: 0;
+    padding: 0.85rem 1.1rem;
+    background: var(--clr-warm-ivory);
+    border-left: 3px solid var(--clr-gold);
+    border-radius: 0 8px 8px 0;
+    font-size: 0.9rem;
+    color: var(--clr-text-muted);
+    line-height: 1.65;
+}
+
+.pr-informational-note a {
+    color: var(--clr-deep-teal);
+    font-weight: 600;
+    text-decoration: underline;
+}
+
+.pr-rights-grid {
+    list-style: none;
+    padding: 0;
+    margin: 1.25rem 0 0;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.1rem;
+}
+
+.pr-right-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.95rem;
+    padding: 1.15rem 1.25rem;
+    background: var(--clr-warm-ivory);
+    border: 1px solid var(--clr-border-light);
+    border-radius: 12px;
+}
+
+.pr-right-num {
+    flex-shrink: 0;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    background: var(--clr-deep-teal);
+    color: var(--clr-white);
+    font-size: 0.85rem;
+    font-weight: 600;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 2px;
+}
+
+.pr-right-item h3 {
+    font-family: var(--font-heading);
+    font-size: 1.08rem;
+    color: var(--clr-navy);
+    margin: 0 0 0.35rem;
+    line-height: 1.35;
+}
+
+.pr-right-item p {
+    margin: 0;
+    font-size: 0.93rem;
+    color: var(--clr-charcoal);
+    line-height: 1.6;
+}
+
+.pr-check-list {
+    list-style: none;
+    padding: 0;
+    margin: 0.85rem 0 0;
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+}
+
+.pr-check-list li {
+    position: relative;
+    padding-left: 1.65rem;
+    font-size: 0.96rem;
+    color: var(--clr-charcoal);
+    line-height: 1.65;
+}
+
+.pr-check-list li::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 0.52rem;
+    width: 9px;
+    height: 9px;
+    border-radius: 50%;
+    background: var(--clr-deep-teal);
+    box-shadow: 0 0 0 3px rgba(23, 107, 112, 0.14);
+}
+
+.pr-contact-box {
+    background: var(--clr-warm-ivory);
+    border: 1px solid var(--clr-border-light);
+    border-radius: 12px;
+    padding: 1.25rem 1.4rem;
+    margin: 1rem 0 1.35rem;
+}
+
+.pr-contact-org {
+    margin: 0 0 0.75rem;
+    color: var(--clr-navy);
+    font-size: 0.98rem;
+    line-height: 1.6;
+}
+
+.pr-contact-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 0.45rem;
+    color: var(--clr-charcoal);
+    font-size: 0.95rem;
+    line-height: 1.65;
+}
+
+.pr-contact-list a {
+    color: var(--clr-deep-teal);
+    font-weight: 600;
+    text-decoration: underline;
+    overflow-wrap: anywhere;
+}
+
+.pr-external-url {
+    word-break: break-word;
+    overflow-wrap: anywhere;
+}
+
+.pr-reminder-callout {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.9rem;
+    padding: 1.15rem 1.3rem;
+    background: rgba(196, 164, 106, 0.13);
+    border: 1px solid rgba(196, 164, 106, 0.5);
+    border-left: 4px solid var(--clr-gold);
+    border-radius: 10px;
+}
+
+.pr-reminder-icon {
+    flex-shrink: 0;
+    color: #82642a;
+    margin-top: 2px;
+}
+
+.pr-reminder-title {
+    font-family: var(--font-heading);
+    font-size: 1.08rem;
+    color: var(--clr-navy);
+    margin: 0 0 0.3rem;
+}
+
+.pr-reminder-text {
+    margin: 0;
+    font-size: 0.94rem;
+    color: var(--clr-charcoal);
+    line-height: 1.6;
+}
+
+@media (max-width: 900px) {
+    .pr-rights-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 575px) {
+    .pr-right-item {
+        padding: 1rem;
+    }
+
+    .pr-contact-box {
+        padding: 1rem 1.1rem;
+    }
+
+    .pr-reminder-callout {
+        padding: 1rem;
     }
 }

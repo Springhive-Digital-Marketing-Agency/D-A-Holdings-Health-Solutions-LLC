@@ -384,5 +384,35 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     });
 
+    document.querySelectorAll('[data-print-pdf]').forEach(printPdfLink => {
+        printPdfLink.addEventListener('click', (e) => {
+            const pdfUrl = printPdfLink.getAttribute('data-print-pdf') || printPdfLink.getAttribute('href');
+            if (!pdfUrl) return;
+
+            e.preventDefault();
+            const pdfWindow = window.open(pdfUrl, '_blank');
+            if (pdfWindow) {
+                let printed = false;
+                const triggerPrint = () => {
+                    if (printed) return;
+                    printed = true;
+                    try {
+                        pdfWindow.focus();
+                        pdfWindow.print();
+                    } catch (err) {
+                        // Browser PDF viewer remains open with built-in print controls
+                    }
+                };
+                pdfWindow.addEventListener('load', () => {
+                    setTimeout(triggerPrint, 350);
+                });
+                setTimeout(triggerPrint, 1200);
+            } else {
+                // Fallback if popup is blocked: open the PDF directly so user can print
+                window.location.href = pdfUrl;
+            }
+        });
+    });
+
 });
 
